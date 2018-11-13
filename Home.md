@@ -5,3 +5,10 @@ People: Link faculty official pages to this web site. <br>
 Events: <br> 
 Contact Us: <br> 
 
+Add School logos to this website. 
+
+Other things: 
+Logo? 
+
+Link to QUBESHUB.org
+
